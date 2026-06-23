@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platino Pools | Construcción y Mantenimiento de Albercas Premium</title>
+    <meta name="description" content="Platino Pools - Construcción, diseño y mantenimiento de albercas de lujo en Guadalajara, Jalisco. Elegancia y durabilidad en cada proyecto.">
+    <meta name="keywords" content="albercas premium Guadalajara, construcción de albercas Jalisco, mantenimiento albercas, albercas de lujo, Platino Pools, piscinas residenciales Guadalajara">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Platino Pools | Elegancia y Durabilidad">
+    <meta property="og:description" content="Construcción y mantenimiento de albercas de lujo. Más de 15 años de experiencia, garantía de 5 años y diseño personalizado.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        montserrat: ['Montserrat', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOADER PREMIUM -->
+    <div id="loader" class="pp-loader">
+        <div class="pp-loader-ring pp-ring-1"></div>
+        <div class="pp-loader-ring pp-ring-2"></div>
+        <div class="pp-loader-core">
+            <img src="imagenes/logo.png" alt="Platino Pools" class="pp-loader-logo">
+        </div>
+        <div class="pp-loader-bottom">
+            <div class="pp-loader-bar-track">
+                <div class="pp-loader-bar" id="loaderBar"></div>
+            </div>
+            <p class="pp-loader-label">Cargando experiencia premium<span class="pp-dots"></span></p>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <header id="navbar">
+        <nav class="nav-container">
+            <a href="#inicio" class="nav-logo">
+                <img src="imagenes/logo.png" alt="Platino Pools" class="nav-logo-img">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#beneficios" class="nav-link">Beneficios</a></li>
+                <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+
+            <a href="https://wa.me/523321749372" target="_blank" class="btn-nav-cta">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                Cotizar Ahora
+            </a>
+
+            <button class="nav-mobile-btn" id="mobileBtn" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="#inicio" class="mobile-link">Inicio</a></li>
+                <li><a href="#servicios" class="mobile-link">Servicios</a></li>
+                <li><a href="#beneficios" class="mobile-link">Beneficios</a></li>
+                <li><a href="#proceso" class="mobile-link">Proceso</a></li>
+                <li><a href="#contacto" class="mobile-link">Contacto</a></li>
+                <li><a href="https://wa.me/523321749372" target="_blank" class="mobile-cta">Cotizar por WhatsApp</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="hero">
+        <div class="hero-bg">
+            <div class="hero-bg-photo"></div>
+            <div class="hero-gradient-base"></div>
+            <canvas id="particleCanvas" class="hero-particles"></canvas>
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+            <div class="hero-orb orb-3"></div>
+            <div class="hero-grid-overlay"></div>
+            <div class="ripple r1"></div>
+            <div class="ripple r2"></div>
+            <div class="ripple r3"></div>
+        </div>
+
+        <div class="hero-inner">
+            <div class="hero-text" id="heroText">
+                <div class="hero-badge hero-el" id="heroBadge">
+                    <span class="badge-dot"></span>
+                    Especialistas en Albercas Premium · Guadalajara, Jalisco
+                </div>
+
+                <h1 class="hero-title" id="heroTitle">
+                    <span class="ht-line hero-el">Diseñamos</span>
+                    <span class="ht-line ht-gradient hero-el">Albercas de</span>
+                    <span class="ht-line hero-el">Lujo Único</span>
+                </h1>
+
+                <p class="hero-sub hero-el" id="heroSub">
+                    Construimos la alberca de tus sueños con materiales premium, diseño exclusivo y los más altos estándares de calidad. Más de 15 años transformando espacios en paraísos privados.
+                </p>
+
+                <div class="hero-ctas hero-el" id="heroCTAs">
+                    <a href="https://wa.me/523321749372" target="_blank" class="btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                        Cotizar mi Alberca
+                    </a>
+                    <a href="#servicios" class="btn-secondary">
+                        Ver Servicios
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                </div>
+
+                <div class="hero-trust hero-el" id="heroTrust">
+                    <div class="trust-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#4A90D9"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                        Garantía Certificada
+                    </div>
+                    <span class="trust-sep">·</span>
+                    <div class="trust-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#4A90D9"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        +15 Años de Experiencia
+                    </div>
+                    <span class="trust-sep">·</span>
+                    <div class="trust-item">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#4A90D9"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        +500 Proyectos
+                    </div>
+                </div>
+            </div>
+
+            <div></div>
+        </div>
+
+        <div class="scroll-down hero-el">
+            <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+            <span>Descubrir</span>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="servicios" class="section sec-services sec-services-photo">
+        <div class="sec-inner">
+            <div class="sec-header reveal">
+                <span class="sec-tag">Nuestros Servicios</span>
+                <h2 class="sec-title">Soluciones Completas<br><span class="grad-text">para tu Alberca</span></h2>
+                <p class="sec-desc">Desde el diseño inicial hasta el mantenimiento continuo, ofrecemos servicios especializados con materiales de primera calidad y acabados de lujo.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="svc-card reveal" data-delay="0">
+                    <div class="svc-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9,22 9,12 15,12 15,22"/></svg>
+                    </div>
+                    <h3>Construcción Premium</h3>
+                    <p>Diseñamos y construimos albercas residenciales y comerciales con materiales de primera calidad y acabados exclusivos adaptados a tu visión.</p>
+                    <ul class="svc-features">
+                        <li>Diseño personalizado en 3D</li>
+                        <li>Materiales certificados</li>
+                        <li>Garantía de 5 años</li>
+                    </ul>
+                    <a href="https://wa.me/523321749372" target="_blank" class="svc-link">Solicitar Cotización <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+
+                <div class="svc-card svc-featured reveal" data-delay="100">
+                    <div class="svc-badge">Más Popular</div>
+                    <div class="svc-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Mantenimiento Integral</h3>
+                    <p>Programas semanales o mensuales para mantener tu alberca en condiciones perfectas todo el año con agua cristalina garantizada.</p>
+                    <ul class="svc-features">
+                        <li>Limpieza profesional semanal</li>
+                        <li>Control de agua y químicos</li>
+                        <li>Revisión de equipos incluida</li>
+                    </ul>
+                    <a href="https://wa.me/523321749372" target="_blank" class="svc-link">Ver Planes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+
+                <div class="svc-card reveal" data-delay="200">
+                    <div class="svc-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="23,6 13.5,15.5 8.5,10.5 1,18"/><polyline points="17,6 23,6 23,12"/></svg>
+                    </div>
+                    <h3>Remodelación</h3>
+                    <p>Renovamos y modernizamos albercas existentes con nuevos recubrimientos, sistemas de filtración y tecnología de vanguardia.</p>
+                    <ul class="svc-features">
+                        <li>Impermeabilización total</li>
+                        <li>Cambio de recubrimientos</li>
+                        <li>Actualización de sistemas</li>
+                    </ul>
+                    <a href="https://wa.me/523321749372" target="_blank" class="svc-link">Solicitar Cotización <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+
+                <div class="svc-card reveal" data-delay="300">
+                    <div class="svc-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M18 12h2M17.66 17.66l-1.41-1.41M12 18v2M7.76 17.66L6.34 19.07M6 12H4M7.76 6.34L6.34 4.93M12 6V4"/></svg>
+                    </div>
+                    <h3>Iluminación LED</h3>
+                    <p>Sistemas LED submarina y perimetral que transforman tu alberca en un espectáculo visual nocturno con millones de colores y efectos.</p>
+                    <ul class="svc-features">
+                        <li>LED RGB multicolor</li>
+                        <li>Control desde smartphone</li>
+                        <li>Bajo consumo energético</li>
+                    </ul>
+                    <a href="https://wa.me/523321749372" target="_blank" class="svc-link">Ver Opciones <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+
+                <div class="svc-card reveal" data-delay="400">
+                    <div class="svc-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                    </div>
+                    <h3>Filtración y Equipos</h3>
+                    <p>Instalación y servicio de bombas, filtros, calentadores y sistemas de automatización de alta eficiencia para cualquier tipo de alberca.</p>
+                    <ul class="svc-features">
+                        <li>Bombas de alta eficiencia</li>
+                        <li>Filtros de cartucho y arena</li>
+                        <li>Calentadores solares/gas</li>
+                    </ul>
+                    <a href="https://wa.me/523321749372" target="_blank" class="svc-link">Solicitar Cotización <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+
+                <div class="svc-card reveal" data-delay="500">
+                    <div class="svc-icon-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    </div>
+                    <h3>Automatización Smart</h3>
+                    <p>Controla tu alberca desde el celular. Programación de bombas, iluminación, temperatura y limpieza automática en un solo sistema inteligente.</p>
+                    <ul class="svc-features">
+                        <li>App de control remoto</li>
+                        <li>Programación horaria</li>
+                        <li>Monitoreo en tiempo real</li>
+                    </ul>
+                    <a href="https://wa.me/523321749372" target="_blank" class="svc-link">Ver Tecnología <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section id="beneficios" class="section sec-benefits sec-benefits-photo">
+        <div class="benefits-bg-orb bo1"></div>
+        <div class="benefits-bg-orb bo2"></div>
+        <div class="sec-inner" style="position:relative;z-index:2">
+            <div class="sec-header reveal">
+                <span class="sec-tag">Por qué Elegirnos</span>
+                <h2 class="sec-title">La Diferencia<br><span class="grad-text">Platino Pools</span></h2>
+                <p class="sec-desc">Nos distingue la dedicación a la excelencia, la calidad de materiales y el compromiso con la satisfacción total de cada cliente.</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="ben-card reveal" data-delay="0">
+                    <div class="ben-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                    <h3>Materiales Premium</h3>
+                    <p>Trabajamos exclusivamente con materiales de primera calidad, certificados y con garantía extendida para asegurar durabilidad excepcional.</p>
+                </div>
+                <div class="ben-card reveal" data-delay="100">
+                    <div class="ben-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg></div>
+                    <h3>Entrega a Tiempo</h3>
+                    <p>Cumplimos con los plazos acordados. Nuestros proyectos se entregan puntualmente, sin sorpresas ni retrasos innecesarios.</p>
+                </div>
+                <div class="ben-card reveal" data-delay="200">
+                    <div class="ben-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></div>
+                    <h3>Equipo Certificado</h3>
+                    <p>Contamos con especialistas certificados en construcción, mantenimiento e instalación de sistemas acuáticos de alto rendimiento.</p>
+                </div>
+                <div class="ben-card reveal" data-delay="300">
+                    <div class="ben-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                    <h3>Garantía de 5 Años</h3>
+                    <p>Respaldamos todos nuestros proyectos con garantía ampliada de 5 años en estructura y acabados. Tu inversión está completamente protegida.</p>
+                </div>
+                <div class="ben-card reveal" data-delay="400">
+                    <div class="ben-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+                    <h3>Diseño Exclusivo</h3>
+                    <p>Cada alberca es única. Nuestros diseñadores crean proyectos personalizados que se adaptan perfectamente a tu espacio y estilo de vida.</p>
+                </div>
+                <div class="ben-card reveal" data-delay="500">
+                    <div class="ben-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006 6l1.56-1.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg></div>
+                    <h3>Soporte 24/7</h3>
+                    <p>Atención personalizada y soporte técnico siempre disponible. Estamos a tu lado en cada etapa y después de la entrega de tu proyecto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="proceso" class="section sec-process">
+        <div class="sec-inner">
+            <div class="sec-header reveal">
+                <span class="sec-tag">Nuestro Proceso</span>
+                <h2 class="sec-title">De la Idea a tu<br><span class="grad-text">Alberca Perfecta</span></h2>
+                <p class="sec-desc">Un proceso claro, transparente y profesional en cada etapa para garantizar que tu proyecto supere todas las expectativas.</p>
+            </div>
+
+            <div class="process-wrap">
+                <div class="process-line"></div>
+
+                <div class="process-step reveal" data-delay="0">
+                    <div class="ps-num">01</div>
+                    <div class="ps-body">
+                        <div class="ps-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006 6l1.56-1.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg></div>
+                        <h3>Contacto Inicial</h3>
+                        <p>Contáctanos por WhatsApp o formulario. Un asesor dedicado te atenderá de inmediato para entender tu proyecto y necesidades específicas.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal" data-delay="150">
+                    <div class="ps-num">02</div>
+                    <div class="ps-body">
+                        <div class="ps-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14,2 14,8 20,8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+                        <h3>Visita y Diseño 3D</h3>
+                        <p>Visitamos tu propiedad, tomamos medidas y elaboramos un diseño personalizado en 3D para que visualices tu alberca antes de iniciar.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal" data-delay="300">
+                    <div class="ps-num">03</div>
+                    <div class="ps-body">
+                        <div class="ps-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                        <h3>Cotización y Aprobación</h3>
+                        <p>Presentamos una cotización detallada y transparente. Sin costos ocultos. Tú apruebas cada detalle antes de que iniciemos los trabajos.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal" data-delay="450">
+                    <div class="ps-num">04</div>
+                    <div class="ps-body">
+                        <div class="ps-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg></div>
+                        <h3>Construcción Premium</h3>
+                        <p>Nuestro equipo ejecuta el proyecto con los más altos estándares. Te mantenemos informado con actualizaciones en cada etapa del proceso.</p>
+                    </div>
+                </div>
+
+                <div class="process-step reveal" data-delay="600">
+                    <div class="ps-num">05</div>
+                    <div class="ps-body">
+                        <div class="ps-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                        <h3>Entrega y Garantía</h3>
+                        <p>Entregamos tu alberca con acabados perfectos, capacitación completa del sistema y 5 años de garantía total respaldada por escrito.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT CTA BAND -->
+    <section class="sec-impact">
+        <div class="impact-water">
+            <div class="iw-ripple iwr1"></div>
+            <div class="iw-ripple iwr2"></div>
+            <div class="iw-ripple iwr3"></div>
+        </div>
+        <div class="impact-overlay"></div>
+        <div class="sec-inner" style="position:relative;z-index:2">
+            <div class="impact-stats reveal">
+                <div class="imp-stat">
+                    <span class="imp-num counter" data-target="500">0</span><span class="imp-plus">+</span>
+                    <span class="imp-label">Albercas Construidas</span>
+                </div>
+                <div class="imp-div"></div>
+                <div class="imp-stat">
+                    <span class="imp-num counter" data-target="15">0</span><span class="imp-plus">+</span>
+                    <span class="imp-label">Años de Experiencia</span>
+                </div>
+                <div class="imp-div"></div>
+                <div class="imp-stat">
+                    <span class="imp-num counter" data-target="98">0</span><span class="imp-plus">%</span>
+                    <span class="imp-label">Clientes Satisfechos</span>
+                </div>
+                <div class="imp-div"></div>
+                <div class="imp-stat">
+                    <span class="imp-num">5</span><span class="imp-plus">★</span>
+                    <span class="imp-label">Calificación Promedio</span>
+                </div>
+            </div>
+
+            <div class="impact-cta reveal">
+                <h2>¿Listo para Crear la Alberca<br>de tus Sueños?</h2>
+                <p>Únete a más de 500 familias que ya disfrutan de una alberca Platino Pools. Contáctanos hoy y recibe tu cotización sin costo.</p>
+                <a href="https://wa.me/523321749372" target="_blank" class="btn-impact">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                    Hablar con un Asesor
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contacto" class="section sec-contact">
+        <div class="sec-inner">
+            <div class="sec-header reveal">
+                <span class="sec-tag">Contáctanos</span>
+                <h2 class="sec-title">Hablemos de<br><span class="grad-text">tu Proyecto</span></h2>
+                <p class="sec-desc">¿Tienes alguna pregunta o quieres iniciar tu proyecto? Estamos listos para atenderte y ayudarte a crear la alberca perfecta.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info reveal">
+                    <div class="ci-item">
+                        <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006 6l1.56-1.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg></div>
+                        <div><h4>WhatsApp / Teléfono</h4><a href="https://wa.me/523321749372" target="_blank">+52 33 2174 9372</a></div>
+                    </div>
+                    <div class="ci-item">
+                        <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                        <div><h4>Correo Electrónico</h4><a href="mailto:contacto@platinopools.com">contacto@platinopools.com</a></div>
+                    </div>
+                    <div class="ci-item">
+                        <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                        <div><h4>Ubicación</h4><span>Mérida, Yucatán, México</span></div>
+                    </div>
+                    <div class="ci-item">
+                        <div class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg></div>
+                        <div><h4>Horario de Atención</h4><span>Lun – Vie: 8:00 AM – 7:00 PM</span><span>Sáb: 9:00 AM – 2:00 PM</span></div>
+                    </div>
+                    <div class="map-wrap">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119876.52697810374!2d-103.4494089953125!3d20.659697999999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8428b18cb52fd39b%3A0xd63d9302bf865750!2sGuadalajara%2C%20Jalisco!5e0!3m2!1ses!2smx!4v1650000000000!5m2!1ses!2smx" width="100%" height="240" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación Platino Pools - Guadalajara"></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrap reveal" data-delay="200">
+                    <form class="cform" id="contactForm">
+                        <h3>Solicita tu Cotización Gratis</h3>
+                        <p>Completa el formulario y te contactamos en menos de 2 horas.</p>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Nombre Completo *</label>
+                                <input type="text" name="nombre" placeholder="Tu nombre completo" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Teléfono / WhatsApp *</label>
+                                <input type="tel" name="telefono" placeholder="+52 999 000 0000" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Correo Electrónico</label>
+                            <input type="email" name="email" placeholder="tu@correo.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Tipo de Servicio *</label>
+                            <select name="servicio" required>
+                                <option value="">Selecciona un servicio...</option>
+                                <option>Construcción de Alberca</option>
+                                <option>Mantenimiento Integral</option>
+                                <option>Remodelación</option>
+                                <option>Iluminación LED</option>
+                                <option>Filtración y Equipos</option>
+                                <option>Automatización Smart</option>
+                                <option>Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Detalles del Proyecto</label>
+                            <textarea name="mensaje" rows="4" placeholder="Cuéntanos sobre tu proyecto: dimensiones, estilo, ubicación..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-form">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9"/></svg>
+                            Enviar Solicitud
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <img src="imagenes/logo.png" alt="Platino Pools" class="footer-logo-img">
+                </div>
+                <p>Elegancia y durabilidad en cada proyecto. Construimos los sueños acuáticos de nuestros clientes en Guadalajara y toda la Zona Metropolitana de Jalisco.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook" class="fs-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                    <a href="#" aria-label="Instagram" class="fs-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                    <a href="https://wa.me/523321749372" target="_blank" aria-label="WhatsApp" class="fs-link"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="#servicios">Construcción de Albercas</a></li>
+                    <li><a href="#servicios">Mantenimiento Integral</a></li>
+                    <li><a href="#servicios">Remodelación</a></li>
+                    <li><a href="#servicios">Iluminación LED</a></li>
+                    <li><a href="#servicios">Filtración y Equipos</a></li>
+                    <li><a href="#servicios">Automatización Smart</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#beneficios">Por qué Elegirnos</a></li>
+                    <li><a href="#proceso">Nuestro Proceso</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="https://wa.me/523321749372" target="_blank">Cotización Gratis</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <div class="footer-contact-list">
+                    <div class="fcl-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012.18 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.15a16 16 0 006 6l1.56-1.56a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92v2z"/></svg><span>+52 33 2174 9372</span></div>
+                    <div class="fcl-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>contacto@platinopools.com</span></div>
+                    <div class="fcl-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Mérida, Yucatán, México</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2024 Platino Pools. Todos los derechos reservados.</p>
+            <p class="footer-slogan">· Elegancia · Durabilidad ·</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/523321749372" target="_blank" class="wa-float" id="waFloat" aria-label="Contactar por WhatsApp">
+        <div class="wa-pulse"></div>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        <span class="wa-tooltip">¡Cotizar Ahora!</span>
+    </a>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
